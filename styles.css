@@ -2141,3 +2141,62 @@ body.dark .project-grid .grid-art {
   outline: 2px solid #d65f7e;
   border-radius: 4px;
 }
+
+/* =========================================
+   SIX-PROJECT CORKBOARD LAYOUT
+========================================= */
+
+@media (min-width: 1025px) {
+
+  .home-layout:not(.simple-active) {
+    height: calc(100dvh - 125px);
+    min-height: 0;
+    grid-template-columns: minmax(195px, 20%) minmax(0, 1fr);
+  }
+
+  .workspace {
+    min-height: 0;
+  }
+
+  .corkboard {
+    container-type: size;
+  }
+
+  .board-project {
+    width: min(20cqw, 43cqh, 185px);
+    padding: 8px 8px 10px;
+  }
+
+  .board-project h3 {
+    font-size: 21px;
+    line-height: 1.05;
+    margin: 6px 0;
+  }
+
+  .board-project p {
+    font-size: 10px;
+    margin-bottom: 5px;
+  }
+
+  .board-project a {
+    font-size: 10px;
+  }
+
+  .quote-note {
+    width: min(16cqw, 155px);
+  }
+
+  .todo-note {
+    width: min(16cqw, 170px);
+  }
+
+}
+
+/* Keep the flower decoration transparent while dragging */
+
+.board-item.blossom,
+.board-item.blossom.dragging {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none;
+}

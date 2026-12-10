@@ -416,8 +416,119 @@ What made this project meaningful to me was that I was able to gain a much great
           "Final composition of the installation."
       }
     ]
+  },
+    
+  {
+    id: "flower-tray",
+    title: "Modular Cherry Blossom Tray",
+    boardTitle: "Flower Tray",
+    date: "Fall 2026",
+    categories: ["engineering", "art"],
+    label: "Product Design / Fabrication / Work in Progress",
+    symbol: "✿",
+    image: "img/flower-tray/flower-tray-cement.jpg",
+    rotation: 0,
+    projectsOnly: false,
+
+    summary:
+      "A modular, cherry blossom-inspired tray made of five individual petals designed to connect magnetically and be rearranged for different uses.",
+
+    role: "Product Design, CAD Modeling, & Fabrication",
+
+    tools:
+      "Onshape, 3D Printing, Mold Making, Rapid Set Cement All, Magnets",
+
+    overview: `Inspired by cherry blossoms, I wanted to create a functional object with an organic form that gives users the freedom to arrange and use its individual petals in different ways.`,
+
+    process: `I developed the petal geometry in CAD, tested the assembly with 3D-printed prototypes, and created a mold to cast multiple cement petals.`,
+
+    outcome: `This project is currently a work in progress. Surface finishes and final assembly will be updated.`,
+
+    media: [
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-single-petal-cad.png",
+        caption:
+          "CAD model of an individual cherry blossom petal."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-full-assembly-cad.png",
+        caption:
+          "CAD assembly of the five individual petals."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-single-petal-3d-printed-magnet.jpg",
+        caption:
+          "3D-printed petal with an integrated magnet."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-full-assembly-3d-printed.jpg",
+        caption:
+          "Testing the full assembly with five 3D-printed petals."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-single-petal-3d-printed-sanded.jpg",
+        caption:
+          "Sanded 3D-printed petal prepared for mold making."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-mold-making.jpg",
+        caption:
+          "Preparing the mold for casting."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-finished-mold.jpg",
+        caption:
+          "Completed mold alongside the original 3D-printed petal."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-petal-wet.jpg",
+        caption:
+          "Freshly poured cement inside the mold."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-petal-dry.jpg",
+        caption:
+          "Cement petal after setting."
+      },
+      {
+        type: "image",
+        src: "img/flower-tray/flower-tray-cement.jpg",
+        caption:
+          "Five cast cement petals arranged into a cherry blossom."
+      }
+    ]
   }
 ];
+
+/* ===========================================
+   CUSTOM PROJECT ORDER
+=========================================== */
+
+const PROJECT_ORDER = [
+  "perseverance",
+  "arc",
+  "baby-rocket",
+  "flower-tray",
+  "installation",
+  "modeling"
+];
+
+PROJECTS.sort((a, b) => {
+  const indexA = PROJECT_ORDER.indexOf(a.id);
+  const indexB = PROJECT_ORDER.indexOf(b.id);
+
+  return (indexA === -1 ? Infinity : indexA) -
+         (indexB === -1 ? Infinity : indexB);
+});
 
 /* ===========================================
    VISITOR STORAGE
@@ -510,49 +621,52 @@ const homeLayout = document.querySelector(".home-layout");
 */
 
 const desktopPositions = {
-  quote: [11, 13],
-  todo: [88, 14],
+  quote: [10, 27],
+  todo: [90, 27],
 
-  modeling: [22, 40],
-  perseverance: [50, 40],
-  "baby-rocket": [78, 40],
+  perseverance: [30, 27],
+  arc: [50, 27],
+  "baby-rocket": [70, 27],
 
-  arc: [32, 77],
-  installation: [69, 77],
+  "flower-tray": [30, 74],
+  installation: [50, 74],
+  modeling: [70, 74],
 
-  pastry: [10, 83],
-  blossom: [91, 83]
+  pastry: [10, 78],
+  blossom: [90, 78]
 };
 
 const tabletPositions = {
-  quote: [12, 13],
-  todo: [88, 14],
+  quote: [18, 17],
+  todo: [82, 17],
 
-  modeling: [21, 40],
-  perseverance: [50, 40],
-  "baby-rocket": [79, 40],
+  perseverance: [18, 48],
+  arc: [50, 48],
+  "baby-rocket": [82, 48],
 
-  arc: [31, 77],
-  installation: [69, 77],
+  "flower-tray": [18, 77],
+  installation: [50, 77],
+  modeling: [82, 77],
 
-  pastry: [9, 85],
-  blossom: [92, 85]
+  pastry: [50, 15],
+  blossom: [50, 94]
 };
 
 const phonePositions = {
-  quote: [26, 10],
-  todo: [74, 11],
+  quote: [25, 12],
+  todo: [75, 12],
 
-  modeling: [26, 31],
-  perseverance: [74, 31],
+  perseverance: [25, 33],
+  arc: [75, 33],
 
-  "baby-rocket": [26, 54],
-  arc: [74, 54],
+  "baby-rocket": [25, 53],
+  "flower-tray": [75, 53],
 
-  installation: [50, 78],
+  installation: [25, 73],
+  modeling: [75, 73],
 
-  pastry: [16, 94],
-  blossom: [85, 94]
+  pastry: [25, 91],
+  blossom: [75, 91]
 };
 
 function layoutKey() {
