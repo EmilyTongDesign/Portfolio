@@ -2200,3 +2200,1764 @@ body.dark .project-grid .grid-art {
   box-shadow: none !important;
   border: none;
 }
+
+/* =====================================================
+   FINAL ASSIGNMENT VIEW — scoped, reversible overrides
+   Original corkboard styling remains unchanged above.
+===================================================== */
+body.final-view {
+  --serif: var(--sans);
+  background-color: var(--ivory);
+  background-image: linear-gradient(to right, #b88e9e16 1px, transparent 1px),
+                    linear-gradient(to bottom, #b88e9e16 1px, transparent 1px);
+  background-size: 32px 32px;
+  transition: none;
+}
+body.final-view h1, body.final-view h2, body.final-view h3 { font-weight: 600; letter-spacing: -0.025em; }
+body.final-view .wordmark { font-weight: 600; }
+body.final-view .nav-links a[href="#projects"],
+body.final-view #lights-toggle,
+body.final-view .home-layout > .profile,
+body.final-view .contact-flower { display: none !important; }
+body.final-view .home-layout.simple-active {
+  display: block; width: min(1200px, 100%); height: auto; min-height: 0;
+  margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px) 70px; overflow: visible;
+}
+body.final-view .simple-home { display: block; height: auto; max-height: none; overflow: visible; padding: 0; }
+.final-hero { padding: clamp(48px, 7vw, 95px) 0 45px; border-bottom: 1px solid var(--border); margin-bottom: 35px; }
+.final-hero h1 { font-size: clamp(45px, 7vw, 78px); line-height: 1.05; margin: 0 0 14px; }
+.final-role { font-size: clamp(14px, 1.7vw, 19px); color: var(--muted); margin: 0 0 22px; }
+.final-quote { color: #96657d; font-size: clamp(29px, 4vw, 46px); line-height: 1.15; margin: 0; }
+body.final-view .simple-home .final-project-heading { font-size: clamp(25px, 3vw, 34px); margin: 0 0 24px; }
+body.final-view #simple-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
+body.final-view .project-grid .grid-art { padding: 0; border: 1px solid var(--border); border-radius: 2px; transition: none; background: var(--paper); }
+body.final-view .project-grid .grid-card:hover .grid-art { transform: none; border-color: var(--border); }
+body.final-view .grid-card h3 { font-size: 18px; line-height: 1.35; }
+body.final-view .grid-card p { font-size: 12px; }
+body.final-view .about-headshot { transform: none; box-shadow: none; border: 1px solid var(--border); }
+body.final-view .about-layout a[href^="mailto:"] { text-decoration: underline; overflow-wrap: anywhere; }
+body.final-view .content-page { max-width: 1200px; }
+body.final-view .content-page h2 { font-size: clamp(32px, 4.5vw, 52px); }
+body.final-view .case-section h3 { font-size: clamp(23px, 3vw, 32px); }
+body.final-view .site-footer { background: var(--paper); }
+body.final-view .media-item, body.final-view .contact-row { box-shadow: none; }
+body.final-view #back-to-top { transition: none; }
+@media (max-width: 900px) { body.final-view #simple-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) { body.final-view #simple-grid { grid-template-columns: 1fr; } }
+@media (max-width: 767px) {
+  body.final-view #mode-toggle { width: auto; min-width: 0; padding: 0 10px; }
+  body.final-view #mode-label { display: inline; }
+}
+
+/* ===========================================
+   SIMPLE PORTFOLIO — PINK & HANDWRITTEN THEME
+
+   Only applies to Simple View.
+   Original interactive styling is preserved.
+=========================================== */
+
+body.final-view {
+  --ivory: #fcf3f5;
+  --paper: #fffafb;
+  --ink: #44353d;
+  --muted: #806b75;
+  --border: #e9cdd7;
+  --pink: #e8b7c5;
+  --image-bg: #f5e7ec;
+
+  --accent: #b5718b;
+  --accent-dark: #92536d;
+  --accent-light: #f5dce5;
+
+  background-color: var(--ivory);
+
+  /* Faint pink grid-paper background */
+  background-image:
+    linear-gradient(
+      rgba(190, 130, 155, 0.10) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(190, 130, 155, 0.10) 1px,
+      transparent 1px
+    );
+
+  background-size: 26px 26px;
+
+  font-family: var(--sans);
+  color: var(--ink);
+}
+
+/* ===========================================
+   HANDWRITTEN HEADINGS
+=========================================== */
+
+body.final-view h1,
+body.final-view h2,
+body.final-view h3 {
+  font-family: "Caveat", cursive;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--accent-dark);
+}
+
+body.final-view h1 {
+  font-size: clamp(60px, 8vw, 96px);
+  line-height: 1.05;
+}
+
+body.final-view h2 {
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1.15;
+}
+
+body.final-view h3 {
+  font-size: clamp(27px, 3vw, 36px);
+  line-height: 1.2;
+}
+
+body.final-view h1 em,
+body.final-view h2 em,
+body.final-view h3 em {
+  font-family: "Caveat", cursive;
+  font-style: normal;
+  color: var(--accent-dark);
+}
+
+/* Keep body text clean and readable */
+
+body.final-view p,
+body.final-view button,
+body.final-view input,
+body.final-view textarea {
+  font-family: var(--sans);
+}
+
+body.final-view .handwritten,
+body.final-view p.handwritten {
+  font-family: "Caveat", cursive;
+  color: var(--accent-dark);
+}
+
+/* ===========================================
+   NAVIGATION
+=========================================== */
+
+body.final-view .navbar {
+  background-color: #f8e2e9;
+  border-bottom: 1px solid #e4bfce;
+  box-shadow: none;
+}
+
+body.final-view .wordmark {
+  font-family: "Caveat", cursive;
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+body.final-view .nav-links a {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+body.final-view .nav-links a:hover,
+body.final-view .nav-links a[aria-current="page"] {
+  color: var(--accent-dark);
+}
+
+/* ===========================================
+   SIMPLE HOMEPAGE
+=========================================== */
+
+body.final-view .simple-home {
+  background: transparent;
+  border: none;
+}
+
+body.final-view .simple-home h1 {
+  color: var(--accent-dark);
+  margin-bottom: 12px;
+}
+
+body.final-view .simple-home .role {
+  font-family: var(--sans);
+  font-size: clamp(14px, 1.6vw, 19px);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+body.final-view .simple-home .handwritten {
+  font-family: "Caveat", cursive;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+body.final-view .simple-home h2 {
+  color: var(--accent-dark);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+}
+
+/* ===========================================
+   PROJECT GALLERY
+=========================================== */
+
+body.final-view .project-grid {
+  gap: clamp(20px, 3vw, 36px);
+}
+
+body.final-view .grid-card {
+  background: #fff9fb;
+  border: 1px solid #e8cbd6;
+  border-radius: 6px;
+  padding: 14px;
+  box-shadow: none;
+
+  /* Keep the gallery static and simple */
+  transform: none;
+  transition: none;
+}
+
+body.final-view .grid-card:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: #c78da4;
+}
+
+body.final-view .grid-art {
+  background-color: #f3e4e9;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+body.final-view .grid-card h3 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(26px, 2.5vw, 34px);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--accent-dark);
+  margin: 15px 0 8px;
+}
+
+body.final-view .grid-card p {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ===========================================
+   INDIVIDUAL PROJECT PAGES
+=========================================== */
+
+body.final-view .content-page {
+  background: transparent;
+}
+
+body.final-view #detail-title {
+  font-family: "Caveat", cursive;
+  font-size: clamp(44px, 6vw, 76px);
+  color: var(--accent-dark);
+}
+
+body.final-view .detail-summary {
+  color: var(--muted);
+  font-family: var(--sans);
+  line-height: 1.8;
+}
+
+body.final-view .detail-meta {
+  background-color: #fae8ee;
+  border-color: var(--border);
+  padding: 20px;
+  border-radius: 5px;
+}
+
+body.final-view .detail-meta small {
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+body.final-view .detail-image {
+  background-color: #f4e4ea;
+  border-color: var(--border);
+}
+
+body.final-view .case-section {
+  border-color: var(--border);
+}
+
+body.final-view .case-section-heading h3 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(32px, 4vw, 45px);
+  color: var(--accent-dark);
+}
+
+body.final-view .case-section-heading span {
+  color: var(--accent);
+}
+
+body.final-view .case-prose p {
+  font-family: var(--sans);
+  color: var(--ink);
+  line-height: 1.9;
+}
+
+body.final-view .media-section h3 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(34px, 4vw, 46px);
+  color: var(--accent-dark);
+}
+
+body.final-view .media-item {
+  background: var(--paper);
+  border-color: var(--border);
+}
+
+body.final-view .media-item figcaption {
+  color: var(--muted);
+}
+
+body.final-view .back-link,
+body.final-view .next-project a {
+  color: var(--accent-dark);
+}
+
+/* ===========================================
+   ABOUT PAGE
+=========================================== */
+
+body.final-view #about h2 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(50px, 6vw, 76px);
+  color: var(--accent-dark);
+}
+
+body.final-view .about-layout p {
+  font-family: var(--sans);
+  color: var(--ink);
+  line-height: 1.9;
+}
+
+body.final-view .about-headshot {
+  background: #f8e0e8;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 16px;
+  transform: none;
+  box-shadow: none;
+}
+
+body.final-view .about-headshot figcaption {
+  font-family: "Caveat", cursive;
+  font-size: 30px;
+  color: var(--accent-dark);
+}
+
+/* ===========================================
+   CONTACT PAGE
+=========================================== */
+
+body.final-view #contact h2 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(48px, 6vw, 76px);
+  color: var(--accent-dark);
+}
+
+body.final-view .contact-row {
+  background-color: #fff7fa;
+  border-color: var(--border);
+}
+
+body.final-view .contact-info small {
+  color: var(--accent-dark);
+}
+
+body.final-view .contact-info a {
+  color: var(--ink);
+}
+
+body.final-view .contact-info a:hover {
+  color: var(--accent-dark);
+}
+
+/* ===========================================
+   BUTTONS AND SMALL ACCENTS
+=========================================== */
+
+body.final-view .primary-button {
+  background-color: #e8b7c5;
+  color: #553643;
+  border: 1px solid #dba6b8;
+  box-shadow: none;
+  transition: none;
+}
+
+body.final-view .primary-button:hover {
+  background-color: #dfabc0;
+  transform: none;
+}
+
+body.final-view .copy-button,
+body.final-view .nav-button {
+  background-color: #f8e2e9;
+  color: var(--accent-dark);
+  border-color: var(--border);
+}
+
+body.final-view .eyebrow {
+  font-family: var(--sans);
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+body.final-view #back-to-top {
+  background-color: #e8b7c5;
+  color: var(--accent-dark);
+  border-color: var(--border);
+}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+body.final-view footer {
+  background-color: #f8e2e9;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+/* ===========================================
+   DISABLE UNNECESSARY ANIMATIONS
+=========================================== */
+
+body.final-view *,
+body.final-view *::before,
+body.final-view *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* ===========================================
+   MOBILE ADJUSTMENTS
+=========================================== */
+
+@media (max-width: 767px) {
+  body.final-view .simple-home h1 {
+    font-size: 58px;
+  }
+
+  body.final-view .simple-home .handwritten {
+    font-size: 30px;
+  }
+
+  body.final-view .grid-card h3 {
+    font-size: 28px;
+  }
+
+  body.final-view .wordmark {
+    font-size: 29px;
+  }
+
+  body.final-view .nav-links {
+    background-color: #f8e2e9;
+  }
+}
+
+/* ===========================================
+   END OF SIMPLE PORTFOLIO THEME
+=========================================== */
+
+/* ===========================================
+   SIMPLE PORTFOLIO — BEIGE & PINK PALETTE
+=========================================== */
+
+body.final-view {
+  --ivory: #f8f5ef;
+  --paper: #fffdf8;
+  --ink: #292929;
+  --muted: #746962;
+  --border: #e6ded4;
+  --pink: #e8b7c5;
+  --image-bg: #eeebe6;
+
+  --accent: #b5718b;
+  --accent-dark: #92536d;
+  --accent-light: #f5dce5;
+
+  background-color: var(--ivory);
+
+  /* Subtle grid-paper texture */
+  background-image:
+    linear-gradient(
+      rgba(160, 140, 125, 0.09) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(160, 140, 125, 0.09) 1px,
+      transparent 1px
+    );
+
+  background-size: 26px 26px;
+}
+
+/* Navigation and footer */
+
+body.final-view .navbar,
+body.final-view footer {
+  background-color: var(--paper);
+  border-color: var(--border);
+}
+
+body.final-view .wordmark {
+  color: var(--ink);
+}
+
+/* Handwritten headings */
+
+body.final-view h1,
+body.final-view h2,
+body.final-view h3 {
+  font-family: "Caveat", cursive;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+body.final-view .simple-home h1 {
+  color: var(--ink);
+}
+
+body.final-view .simple-home h2 {
+  color: var(--ink);
+}
+
+/* Keep the tagline pink */
+
+body.final-view .simple-home .handwritten {
+  color: var(--accent);
+}
+
+/* Project cards */
+
+body.final-view .grid-card {
+  background-color: var(--paper);
+  border: 1px solid var(--border);
+}
+
+body.final-view .grid-card h3 {
+  color: var(--ink);
+}
+
+body.final-view .grid-card:hover {
+  border-color: var(--pink);
+}
+
+/* Project detail pages */
+
+body.final-view #detail-title,
+body.final-view .case-section-heading h3,
+body.final-view .media-section h3 {
+  color: var(--ink);
+}
+
+body.final-view .detail-meta {
+  background-color: var(--paper);
+  border-color: var(--border);
+}
+
+body.final-view .detail-image {
+  background-color: var(--image-bg);
+}
+
+/* About page */
+
+body.final-view #about h2 {
+  color: var(--ink);
+}
+
+body.final-view .about-headshot {
+  background-color: var(--paper);
+  border-color: var(--border);
+}
+
+/* Contact page */
+
+body.final-view #contact h2 {
+  color: var(--ink);
+}
+
+body.final-view .contact-row {
+  background-color: var(--paper);
+  border-color: var(--border);
+}
+
+/* Pink accents */
+
+body.final-view .primary-button {
+  background-color: var(--pink);
+  border-color: var(--pink);
+  color: #553643;
+}
+
+body.final-view .eyebrow,
+body.final-view .back-link,
+body.final-view .next-project a,
+body.final-view .case-section-heading span,
+body.final-view .about-headshot figcaption {
+  color: var(--accent);
+}
+
+@media (max-width: 767px) {
+  body.final-view .nav-links {
+    background-color: var(--paper);
+  }
+}
+
+/* ===========================================
+   CONSISTENT PROJECT IMAGE SIZING
+=========================================== */
+
+/* Equal-height project cards */
+
+body.final-view .project-grid {
+  align-items: stretch;
+}
+
+body.final-view .grid-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+}
+
+/* All homepage thumbnails use the same frame */
+
+body.final-view .grid-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+
+  padding: 0;
+  overflow: hidden;
+
+  background-color: var(--image-bg);
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+/* Preserve the entire original photograph */
+
+body.final-view .grid-art img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain !important;
+  object-position: center;
+
+  margin: 0;
+  padding: 0;
+  transform: none !important;
+}
+
+/* Prevent titles from shifting card information */
+
+body.final-view .grid-card h3 {
+  margin: 15px 0 10px;
+  line-height: 1.15;
+}
+
+body.final-view .grid-card p {
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+/* Main image on individual project pages */
+
+body.final-view .detail-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+
+  overflow: hidden;
+  background-color: var(--image-bg);
+}
+
+body.final-view .detail-image img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+
+  object-fit: contain !important;
+  object-position: center;
+}
+
+/* Process and documentation photographs */
+
+body.final-view .media-grid {
+  align-items: start;
+}
+
+body.final-view .media-item {
+  min-width: 0;
+}
+
+body.final-view .media-item img,
+body.final-view .media-item video {
+  display: block;
+
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+
+  object-fit: contain !important;
+  object-position: center;
+
+  background-color: var(--image-bg);
+  transform: none !important;
+}
+
+/* ===========================================
+   FINAL VIEW BACKGROUND
+   Beige + Pink blend with subtle squiggles
+   and CAD / sketch-inspired linework
+=========================================== */
+
+body.final-view {
+  --ivory: #f8f5ef;
+  --paper: #fffdf8;
+  --ink: #292929;
+  --muted: #746962;
+  --border: #e6ded4;
+  --pink: #e8b7c5;
+  --image-bg: #eeebe6;
+
+  --accent: #b38aa0;
+  --accent-dark: #8f6d82;
+  --accent-light: #f3dfe6;
+
+  position: relative;
+  background-color: var(--ivory);
+  color: var(--ink);
+  overflow-x: hidden;
+
+  /* Base grid paper + blended beige/pink washes */
+  background-image:
+    linear-gradient(rgba(165, 150, 138, 0.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(165, 150, 138, 0.10) 1px, transparent 1px),
+    radial-gradient(circle at 8% 18%, rgba(232, 183, 197, 0.28) 0%, rgba(232, 183, 197, 0.18) 16%, rgba(232, 183, 197, 0.00) 34%),
+    radial-gradient(circle at 92% 24%, rgba(232, 183, 197, 0.22) 0%, rgba(232, 183, 197, 0.12) 18%, rgba(232, 183, 197, 0.00) 34%),
+    radial-gradient(circle at 80% 82%, rgba(232, 183, 197, 0.16) 0%, rgba(232, 183, 197, 0.08) 16%, rgba(232, 183, 197, 0.00) 34%),
+    linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.12));
+  background-size:
+    26px 26px,
+    26px 26px,
+    auto,
+    auto,
+    auto,
+    auto;
+  background-position:
+    0 0,
+    0 0,
+    0 0,
+    0 0,
+    0 0,
+    0 0;
+}
+
+/* Decorative background layer 1: soft squiggles / flowing lines */
+body.final-view::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -2;
+  opacity: 0.72;
+
+  background:
+    /* left-bottom sweeping curves */
+    radial-gradient(1200px 520px at -12% 100%,
+      transparent 72%,
+      rgba(179, 138, 160, 0.17) 72.4%,
+      transparent 73.2%,
+      transparent 75.5%,
+      rgba(179, 138, 160, 0.14) 75.9%,
+      transparent 76.8%,
+      transparent 79%,
+      rgba(179, 138, 160, 0.12) 79.4%,
+      transparent 80.2%,
+      transparent 82.6%,
+      rgba(179, 138, 160, 0.10) 83%,
+      transparent 83.7%),
+
+    /* right-side sweeping curves */
+    radial-gradient(980px 620px at 112% 70%,
+      transparent 69%,
+      rgba(179, 138, 160, 0.14) 69.5%,
+      transparent 70.2%,
+      transparent 72.5%,
+      rgba(179, 138, 160, 0.12) 73%,
+      transparent 73.8%,
+      transparent 76.2%,
+      rgba(179, 138, 160, 0.10) 76.7%,
+      transparent 77.5%),
+
+    /* faint center sweep */
+    linear-gradient(
+      14deg,
+      transparent 44%,
+      rgba(232, 183, 197, 0.08) 49%,
+      rgba(232, 183, 197, 0.10) 52%,
+      transparent 58%
+    );
+}
+
+/* Decorative background layer 2: CAD / sketch-like circles and guides */
+body.final-view::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.70;
+
+  background:
+    /* top center technical rings */
+    radial-gradient(circle at 50% 5%,
+      transparent 0 64px,
+      rgba(179, 138, 160, 0.16) 64px 66px,
+      transparent 66px 84px,
+      rgba(179, 138, 160, 0.13) 84px 85px,
+      transparent 85px 108px,
+      rgba(179, 138, 160, 0.10) 108px 109px,
+      transparent 109px),
+
+    /* top center faint outer ring */
+    radial-gradient(circle at 50% 5%,
+      transparent 0 138px,
+      rgba(179, 138, 160, 0.08) 138px 139px,
+      transparent 139px),
+
+    /* diagonal CAD guide lines */
+    linear-gradient(138deg,
+      transparent 0 72%,
+      rgba(179, 138, 160, 0.10) 72.2%,
+      transparent 72.5%),
+
+    linear-gradient(26deg,
+      transparent 0 74%,
+      rgba(179, 138, 160, 0.09) 74.2%,
+      transparent 74.6%),
+
+    linear-gradient(90deg,
+      transparent 0 83.5%,
+      rgba(179, 138, 160, 0.07) 83.7%,
+      transparent 84%),
+
+    /* small technical circles / nodes */
+    radial-gradient(circle at 42% 10%, rgba(179, 138, 160, 0.16) 0 2px, transparent 2.5px),
+    radial-gradient(circle at 58% 9%, rgba(179, 138, 160, 0.13) 0 2px, transparent 2.5px),
+    radial-gradient(circle at 63% 16%, rgba(179, 138, 160, 0.13) 0 2px, transparent 2.5px);
+}
+
+/* Make sure page content sits above the decorative layers */
+body.final-view .navbar,
+body.final-view main,
+body.final-view footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===========================================
+   TYPOGRAPHY
+=========================================== */
+
+/* More Caveat, but not absolutely everywhere */
+body.final-view h1,
+body.final-view h2,
+body.final-view h3,
+body.final-view .wordmark,
+body.final-view .handwritten,
+body.final-view .grid-card h3,
+body.final-view #detail-title,
+body.final-view .case-section-heading h3,
+body.final-view .media-section h3,
+body.final-view #about h2,
+body.final-view #contact h2 {
+  font-family: "Caveat", cursive;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0;
+}
+
+body.final-view .wordmark {
+  font-size: 31px;
+}
+
+body.final-view h1 {
+  font-size: clamp(54px, 7vw, 88px);
+  line-height: 1.02;
+}
+
+body.final-view h2 {
+  font-size: clamp(40px, 5vw, 68px);
+  line-height: 1.08;
+}
+
+body.final-view h3,
+body.final-view .grid-card h3 {
+  font-size: clamp(27px, 3vw, 36px);
+  line-height: 1.12;
+}
+
+body.final-view p,
+body.final-view small,
+body.final-view a,
+body.final-view button,
+body.final-view input,
+body.final-view textarea {
+  font-family: var(--sans);
+}
+
+body.final-view .eyebrow,
+body.final-view .simple-home .handwritten,
+body.final-view .about-headshot figcaption,
+body.final-view .case-section-heading span,
+body.final-view .back-link,
+body.final-view .next-project a {
+  color: var(--accent);
+}
+
+/* ===========================================
+   SURFACES / CARDS
+=========================================== */
+
+body.final-view .navbar,
+body.final-view footer {
+  background: rgba(255, 253, 248, 0.92);
+  backdrop-filter: blur(2px);
+  border-color: var(--border);
+}
+
+body.final-view .grid-card,
+body.final-view .contact-row,
+body.final-view .about-headshot,
+body.final-view .detail-meta,
+body.final-view .media-item {
+  background: rgba(255, 253, 248, 0.90);
+  border: 1px solid var(--border);
+}
+
+body.final-view .grid-card:hover {
+  border-color: #d7b7c4;
+}
+
+body.final-view .detail-image {
+  background-color: rgba(238, 235, 230, 0.88);
+  border-color: var(--border);
+}
+
+body.final-view .primary-button {
+  background-color: #ead0d9;
+  border-color: #dfc0cc;
+  color: #5b434f;
+}
+
+body.final-view .primary-button:hover {
+  background-color: #e4c4cf;
+}
+
+/* ===========================================
+   CONSISTENT PROJECT IMAGE FRAMES
+   Keeps all images visible without weird cropping
+=========================================== */
+
+body.final-view .project-grid {
+  align-items: stretch;
+}
+
+body.final-view .grid-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+body.final-view .grid-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: rgba(238, 235, 230, 0.92);
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+body.final-view .grid-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+  object-position: center;
+  display: block;
+}
+
+body.final-view .grid-card p {
+  margin-top: auto;
+}
+
+/* Hero image on project pages */
+body.final-view .detail-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+body.final-view .detail-image img {
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: contain !important;
+  object-position: center;
+  display: block;
+}
+
+/* Process/gallery images */
+body.final-view .media-item img,
+body.final-view .media-item video {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain !important;
+  object-position: center;
+  background-color: rgba(238, 235, 230, 0.92);
+  display: block;
+}
+
+/* ===========================================
+   MOBILE
+=========================================== */
+
+@media (max-width: 767px) {
+  body.final-view::before {
+    opacity: 0.58;
+  }
+
+  body.final-view::after {
+    opacity: 0.52;
+  }
+
+  body.final-view .wordmark {
+    font-size: 28px;
+  }
+
+  body.final-view .nav-links {
+    background: rgba(255, 253, 248, 0.97);
+  }
+}
+
+/* ===========================================
+   FIX BACK TO TOP BUTTON
+=========================================== */
+
+body.final-view #back-to-top {
+  position: fixed !important;
+
+  bottom: 25px !important;
+  right: 25px !important;
+  left: auto !important;
+  top: auto !important;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  margin: 0;
+
+  border-radius: 50%;
+  border: 1px solid #d8b5c4;
+
+  background-color: #ead0d9;
+  color: #795568;
+
+  font-size: 22px;
+
+  z-index: 9999 !important;
+  transform: none !important;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Only show when the user scrolls down */
+
+body.final-view #back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Hover appearance */
+
+body.final-view #back-to-top:hover {
+  background-color: #dfb7c7;
+}
+
+/* Mobile positioning */
+
+@media (max-width: 767px) {
+  body.final-view #back-to-top {
+    bottom: calc(16px + env(safe-area-inset-bottom)) !important;
+    right: 16px !important;
+
+    width: 42px;
+    height: 42px;
+
+    font-size: 19px;
+  }
+}
+
+/* ===========================================
+   BACK TO TOP — CONSISTENT BUTTON DESIGN
+=========================================== */
+
+body.final-view #back-to-top {
+  position: fixed !important;
+  bottom: 24px !important;
+  right: 24px !important;
+  top: auto !important;
+  left: auto !important;
+
+  /* Allow enough space for the text */
+  width: auto !important;
+  height: auto !important;
+  min-width: 0;
+  max-width: none;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px 20px;
+  margin: 0;
+
+  /* Match the website's other buttons */
+  background: var(--pink);
+  color: #553643;
+  border: 1px solid #dba6b8;
+  border-radius: 28px;
+
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+
+  box-shadow: none;
+  cursor: pointer;
+
+  z-index: 9999 !important;
+  transform: none !important;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Restore the text label */
+
+body.final-view #back-to-top span {
+  display: inline !important;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+/* Arrow sizing */
+
+body.final-view #back-to-top svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Show button when scrolling */
+
+body.final-view #back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Match other button hover styles */
+
+body.final-view #back-to-top:hover {
+  background: #dfabc0;
+  border-color: #d19aaf;
+}
+
+/* Prevent footer from covering the button */
+
+body.final-view footer {
+  z-index: 0 !important;
+  overflow: visible !important;
+  backdrop-filter: none;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  body.final-view #back-to-top {
+    bottom: 16px !important;
+    right: 16px !important;
+    padding: 10px 16px;
+    font-size: 12px;
+  }
+}
+
+/* ===========================================
+   UNIFIED BUTTON DESIGN
+   Applies to all Simple View pages
+=========================================== */
+
+body.final-view {
+  --button-bg: #e8b7c5;
+  --button-text: #553643;
+  --button-border: #dba6b8;
+  --button-hover: #dca6b8;
+  --button-radius: 30px;
+}
+
+/* Consistent button styling */
+
+body.final-view .primary-button,
+body.final-view .nav-button,
+body.final-view .copy-button,
+body.final-view .text-button,
+body.final-view .filter,
+body.final-view .back-link,
+body.final-view .next-project a,
+body.final-view #back-to-top {
+  background: var(--button-bg) !important;
+  color: var(--button-text) !important;
+  border: 1px solid var(--button-border) !important;
+  border-radius: var(--button-radius) !important;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 11px 20px;
+
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: none !important;
+  cursor: pointer;
+}
+
+/* Consistent hover color */
+
+body.final-view .primary-button:hover,
+body.final-view .nav-button:hover,
+body.final-view .copy-button:hover,
+body.final-view .text-button:hover,
+body.final-view .filter:hover,
+body.final-view .back-link:hover,
+body.final-view .next-project a:hover,
+body.final-view #back-to-top:hover {
+  background: var(--button-hover) !important;
+  color: var(--button-text) !important;
+  border-color: var(--button-border) !important;
+  box-shadow: none !important;
+}
+
+/* Icon-only buttons */
+
+body.final-view .copy-button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+
+/* Consistent icon and text colors */
+
+body.final-view .copy-button svg,
+body.final-view #back-to-top svg {
+  stroke: currentColor;
+  fill: none;
+}
+
+body.final-view #back-to-top span {
+  color: inherit !important;
+  font-family: inherit;
+}
+
+/* Keep Back to Top above the footer */
+
+body.final-view #back-to-top {
+  width: auto !important;
+  height: auto !important;
+  z-index: 9999 !important;
+}
+
+/* ===========================================
+   HIDE FOOTER — SIMPLE PORTFOLIO ONLY
+=========================================== */
+
+body.final-view footer {
+  display: none !important;
+}
+
+/* ===========================================
+   UNIFIED LIGHT IMAGE BACKGROUNDS
+=========================================== */
+
+body.final-view {
+  --image-bg: #fffdf8;
+}
+
+/* All image containers and media */
+
+body.final-view .grid-art,
+body.final-view .project-art,
+body.final-view .detail-image,
+body.final-view .media-item,
+body.final-view .about-headshot,
+body.final-view .grid-art img,
+body.final-view .project-art img,
+body.final-view .detail-image img,
+body.final-view .media-item img,
+body.final-view .media-item video,
+body.final-view .media-item figcaption {
+  background: var(--image-bg) !important;
+  background-image: none !important;
+}
+
+/* ===========================================
+   IMPROVED SECTION VISIBILITY
+=========================================== */
+
+/* More visible grid-paper background */
+
+body.final-view {
+  background-image:
+    linear-gradient(
+      rgba(160, 140, 125, 0.16) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(160, 140, 125, 0.16) 1px,
+      transparent 1px
+    ),
+    radial-gradient(
+      ellipse at 0% 10%,
+      #efd1dc 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 100% 85%,
+      #efd1dc 0%,
+      transparent 50%
+    );
+
+  background-size:
+    26px 26px,
+    26px 26px,
+    auto,
+    auto;
+}
+
+/* Make decorative squiggles and CAD lines more visible */
+
+body.final-view::before,
+body.final-view::after {
+  opacity: 1;
+}
+
+/* Stronger section headings */
+
+body.final-view .simple-home h2,
+body.final-view .content-page h2,
+body.final-view .case-section-heading h3,
+body.final-view .media-section h3 {
+  font-family: "Caveat", cursive;
+  font-weight: 700;
+  color: #805568;
+}
+
+/* More defined section dividers */
+
+body.final-view .simple-home h2,
+body.final-view .case-section,
+body.final-view .media-section {
+  border-bottom: 2px solid #d4a6b8;
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+}
+
+/* More visible project card borders */
+
+body.final-view .grid-card,
+body.final-view .media-item,
+body.final-view .detail-image,
+body.final-view .detail-meta,
+body.final-view .contact-row,
+body.final-view .about-headshot {
+  border: 1.5px solid #d8b9c5;
+}
+
+/* More defined navigation bar */
+
+body.final-view .navbar {
+  border-bottom: 2px solid #d4a6b8;
+}
+
+/* ===========================================
+   SIMPLIFY PROJECT INFORMATION
+=========================================== */
+
+/* Hide the My Role section */
+
+body.final-view .detail-meta > div:has(#detail-role) {
+  display: none !important;
+}
+
+/* Allow Tools & Materials to occupy the full width */
+
+body.final-view .detail-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+body.final-view .detail-meta > div {
+  width: 100%;
+  max-width: none;
+}
+
+/* Format the Tools & Materials heading */
+
+body.final-view .detail-meta small {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--accent-dark);
+}
+
+/* Format the list of tools and materials */
+
+body.final-view #detail-tools {
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 8px 0 0;
+}
+
+/* ===========================================
+   IMPROVED PROJECT LABEL READABILITY
+=========================================== */
+
+/* Project dates and categories on homepage */
+
+body.final-view .grid-card p {
+  color: #795064 !important;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Project dates and categories on detail pages */
+
+body.final-view #detail-category {
+  color: #795064 !important;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.8px;
+}
+
+/* ===========================================
+   LARGER PROJECT CARDS
+=========================================== */
+
+/* Increase the available homepage width */
+
+body.final-view .simple-home {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Two larger project cards per row */
+
+body.final-view .project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* Larger project cards */
+
+body.final-view .grid-card {
+  padding: 18px;
+  container-type: normal;
+}
+
+/* Keep consistent image proportions */
+
+body.final-view .grid-art {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+/* Restore readable project labels */
+
+body.final-view .grid-card p {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.6;
+  white-space: normal;
+  color: #795064 !important;
+}
+
+/* Project titles */
+
+body.final-view .grid-card h3 {
+  font-family: "Caveat", cursive;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+/* Mobile layout */
+
+@media (max-width: 767px) {
+  body.final-view .project-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  body.final-view .grid-card h3 {
+    font-size: 30px;
+  }
+}
+
+/* ===========================================
+   RIGHT-ALIGNED NAVIGATION BAR
+=========================================== */
+
+body.final-view .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+body.final-view .wordmark {
+  margin-right: auto;
+}
+
+body.final-view .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-left: auto;
+  gap: 30px;
+}
+
+/* Remove unnecessary space from hidden controls */
+@media (min-width: 768px) {
+  body.final-view .nav-actions {
+    display: none;
+  }
+}
+
+/* Preserve mobile navigation */
+@media (max-width: 767px) {
+  body.final-view .nav-links:not(.open) {
+    display: none;
+  }
+
+  body.final-view .nav-actions {
+    display: flex;
+    margin-left: auto;
+  }
+}
+
+/* ===========================================
+   ABOUT PAGE — FULL HEIGHT WITHOUT EXTRA SPACE
+=========================================== */
+
+body.final-view:has(#about.active) {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+body.final-view:has(#about.active) main {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+body.final-view #about {
+  min-height: 0;
+  height: auto;
+  margin: 0 auto;
+  padding-top: 40px;
+  padding-bottom: 30px;
+  background: transparent !important;
+  border: none;
+}
+
+body.final-view #about .about-layout {
+  background: transparent;
+  min-height: 0;
+  margin-bottom: 0;
+}
+
+body.final-view:has(#about.active) footer {
+  display: none !important;
+}
+
+/* ===========================================
+   CONSISTENT BODY TEXT ACROSS ALL PAGES
+=========================================== */
+
+body.final-view {
+  --body-text: #292929;
+  --body-font-size: 15px;
+  --body-font-weight: 400;
+  --body-line-height: 1.8;
+}
+
+/* Main descriptive text across all pages */
+
+body.final-view .section-lead,
+body.final-view .detail-summary,
+body.final-view .case-prose p,
+body.final-view #about .about-layout p:not(.eyebrow),
+body.final-view .bio-box p,
+body.final-view .detail-meta p,
+body.final-view #detail-tools,
+body.final-view .simple-home .role {
+  color: var(--body-text) !important;
+  font-family: var(--sans);
+  font-size: var(--body-font-size);
+  font-weight: var(--body-font-weight);
+  line-height: var(--body-line-height);
+  letter-spacing: 0;
+}
+
+/* Project image captions */
+
+body.final-view .media-item figcaption {
+  color: var(--body-text) !important;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Contact information */
+
+body.final-view .contact-info a {
+  color: var(--body-text) !important;
+  font-family: var(--sans);
+  font-weight: 500;
+}
+
+/* Keep project category labels dark pink */
+
+body.final-view .grid-card p,
+body.final-view .project-category,
+body.final-view #detail-category {
+  color: #795064 !important;
+}
+
+/* ===========================================
+   HANDWRITTEN PROJECT SECTION NUMBERS
+=========================================== */
+
+body.final-view .case-section-heading span {
+  font-family: "Caveat", cursive;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 700;
+  color: #805568 !important;
+  letter-spacing: 0;
+  opacity: 1;
+  line-height: 1.2;
+}
+
+body.final-view .case-section-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+body.final-view .case-section-heading h3 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 700;
+  color: #805568;
+  margin: 0;
+}
+
+/* Homepage professional title */
+
+body.final-view #simple-home .section-lead {
+  color: #292929 !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-weight: 700 !important;
+}
+
+body.final-view p.role {
+  color: #222222 !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+body.final-view #simple-home .final-hero .final-role {
+  color: #222222 !important;
+  -webkit-text-fill-color: #222222 !important;
+  font-family: "DM Sans", sans-serif !important;
+  opacity: 1 !important;
+}

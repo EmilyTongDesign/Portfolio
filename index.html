@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f5ef">
-  <meta name="description" content="Emily Tong - Designer and Engineer. A portfolio of engineering, design, fabrication, and art.">
+  <meta name="description" content="Emily Tong - Designer, Physical Design and Creative Fabrication. A portfolio of engineering, design, fabrication, and art.">
   <title>Emily Tong | Design Portfolio</title>
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='76' font-size='82' text-anchor='middle'%3E%E2%9C%BF%3C/text%3E%3C/svg%3E">
@@ -18,7 +18,7 @@
   <script src="script.js" defer></script>
 </head>
 
-<body>
+<body class="final-view">
 
   <!-- NAVIGATION -->
   <header class="navbar">
@@ -35,7 +35,7 @@
       <button id="mode-toggle" class="nav-button" type="button"
               aria-pressed="false" title="Switch portfolio view">
         <span aria-hidden="true">▦</span>
-        <span id="mode-label">Simple View</span>
+        <span id="mode-label">Interactive View</span>
       </button>
 
       <button id="lights-toggle" class="nav-button" type="button"
@@ -58,14 +58,14 @@
 
     <!-- HOME PAGE -->
     <section id="home" class="page active">
-      <div class="home-layout">
+      <div class="home-layout simple-active">
 
         <!-- PERSONAL SIDEBAR -->
         <aside class="profile">
           <p class="eyebrow">A Little Introduction</p>
 
           <h1>Hi, I'm <em>Emily!</em></h1>
-          <p class="role">Designer & Engineer</p>
+          <p class="role">Designer | Physical Design &amp; Creative Fabrication</p>
 
           <p class="bio">
             I'm an Integrated Design & Media student at
@@ -108,7 +108,7 @@
         </aside>
 
         <!-- INTERACTIVE CORKBOARD -->
-        <section id="workspace" class="workspace"
+        <section id="workspace" class="workspace" hidden
                  aria-label="Interactive portfolio corkboard">
 
           <div class="workspace-heading">
@@ -276,14 +276,15 @@
         </section>
 
         <!-- SIMPLE HOME VIEW -->
-        <section id="simple-home" class="simple-home" hidden>
-          <p class="eyebrow">A Collection of Things I've Made</p>
-          <h2>Projects</h2>
-
-          <p class="section-lead">
-            A collection of engineering projects,
-            fabrication, and creative exploration.
-          </p>
+        <section id="simple-home" class="simple-home">
+          <header class="final-hero">
+            <div>
+              <h1>Emily Tong</h1>
+              <p class="final-role">Designer | Physical Design &amp; Creative Fabrication</p>
+              <p class="final-quote handwritten">Bridging Art and Engineering Together</p>
+            </div>
+          </header>
+          <h2 class="final-project-heading" id="home-projects">Projects</h2>
 
           <div id="simple-grid" class="project-grid"></div>
         </section>
@@ -294,7 +295,7 @@
     <section id="projects" class="page content-page">
       <div class="page-intro">
         <p class="eyebrow">A Collection of Things I've Made</p>
-        <h2>Projects</em></h2>
+        <h2>Projects</h2>
 
         <p class="section-lead">
           A collection of engineering projects,
@@ -378,7 +379,6 @@
 
       <!-- PROCESS PHOTOGRAPHY AND VIDEO -->
       <section class="media-section">
-        <p class="eyebrow">Behind the Work</p>
         <h3>Process & Documentation</h3>
         <div id="project-media" class="media-grid"></div>
       </section>
@@ -394,24 +394,13 @@
     <section id="about" class="page content-page">
       <div class="about-layout">
         <div>
-          <p class="eyebrow">Find out a little more</p>
+          
 
           <h2>About Me</h2>
 
-          <p>
-            Hi! I'm Emily Tong, an Integrated Design & Media
-            student at New York University Tandon School of
-            Engineering, with minors in Mechanical Engineering
-            and Mathematics.
-          </p>
-
-          <p>
-            I enjoy exploring the space between art & engineering 
-            and finding ways to bring the two together. 
-            Through creativity and technical problem-solving, I aim 
-            to turn ideas into thoughtful designs that serve a purpose.         
-          </p>
-
+          <p>Hi, I'm Emily!</p>
+          <p>I'm a designer with a passion for physical design and creative fabrication. I enjoy bridging art and engineering together by combining artistic expression with technical problem solving. My goal is to bring ideas to life through thoughtful designs that are both functional and visually meaningful. I'm always excited to explore new creative possibilities and connect with others who share a passion for design and engineering.</p>
+          <p>I'm currently studying Integrated Design &amp; Media at NYU Tandon School of Engineering, with minors in Mechanical Engineering and Mathematics.</p>
           <p>
             Outside of school, I enjoy drawing, calligraphy,
             baking, playing video games, and making handmade
@@ -437,7 +426,6 @@
 
     <!-- CONTACT PAGE -->
     <section id="contact" class="page content-page contact-page">
-      <p class="eyebrow">Currently seeking internships and other opportunities</p>
 
       <h2>Let's create something together</h2>
 
